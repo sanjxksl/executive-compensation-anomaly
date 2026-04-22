@@ -1,0 +1,11 @@
+# WRDS-licensed data -- not for redistribution
+*.db
+*.db-journal
+data/
+
+# Tableau workbook (binary, not useful in version control)
+*.twb
+*.twbr
+
+# macOS
+.DS_Store
